@@ -14,4 +14,4 @@ Kinetiq is a sports retail website built for athletes who want gear that keeps u
 - Travel page for travel-ready gear
 - Easy navigation across all pages from the top menu
 
-## DEV - Niks and [Name](https://github.com/T3nch11)
+## DEV - Niks and [Marius](https://github.com/T3nch11)
